@@ -1,4 +1,3 @@
-
 # Smart Traffic Light Control
 
 Eine interaktive Simulation einer automatisierten
@@ -64,3 +63,7 @@ um eine reale Verkehrssteuerung.
 ## Autor
 
 Mahmud Ibrahim
+
+## Portfolio
+
+[Weitere Lernprojekte / More learning projects](https://github.com/mahmud-ibrahim-tech)
