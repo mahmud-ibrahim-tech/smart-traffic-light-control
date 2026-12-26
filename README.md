@@ -67,3 +67,7 @@ Mahmud Ibrahim
 ## Portfolio
 
 [Weitere Lernprojekte / More learning projects](https://github.com/mahmud-ibrahim-tech)
+
+## Online-Demo
+
+[Streamlit-Anwendung öffnen](https://mahmud-smart-traffic.streamlit.app) (Kostenloser Dienst; die Anwendung kann bei Inaktivität pausieren.)
