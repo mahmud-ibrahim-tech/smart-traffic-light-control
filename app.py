@@ -13,7 +13,6 @@ st.set_page_config(
 
 # Shared Mahmud Ibrahim identity; the simulation stays independent.
 from pathlib import Path
-st.sidebar.image(str(Path(__file__).with_name("mi-lab-logo.webp")), width=100)
 st.sidebar.caption("Mahmud Ibrahim · Lernstation 04")
 st.sidebar.markdown("[← Mahmud Ibrahim · Portfolio](https://mahmud-ibrahim-tech.github.io/mahmud-ibrahim-tech/)")
 with st.sidebar.expander("Weitere Stationen / Other stations"):

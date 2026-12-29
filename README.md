@@ -1,5 +1,3 @@
-<p align="center"><img src="https://raw.githubusercontent.com/mahmud-ibrahim-tech/mahmud-ibrahim-tech/main/docs/logo.webp" alt="Mahmud Ibrahim" width="72"></p>
-
 # Smart Traffic Light Control
 
 **Wie lässt sich eine feste Schaltfolge mit klaren Zuständen und Übergängen modellieren?**
