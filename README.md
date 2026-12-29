@@ -1,4 +1,35 @@
+<p align="center"><img src="https://raw.githubusercontent.com/mahmud-ibrahim-tech/mahmud-ibrahim-tech/main/docs/logo.webp" alt="MI LAB" width="72"></p>
+
 # Smart Traffic Light Control
+
+**Wie lässt sich eine feste Schaltfolge mit klaren Zuständen und Übergängen modellieren?**
+
+Eine interaktive Lernsimulation für zeitgesteuerte Ablaufsteuerung mit einem endlichen Zustandsautomaten.
+
+[**Interaktive Demo öffnen**](https://mahmud-smart-traffic.streamlit.app/) · [Tests & GitHub Actions](https://github.com/mahmud-ibrahim-tech/smart-traffic-light-control/actions) · [MI LAB Portfolio](https://mahmud-ibrahim-tech.github.io/mahmud-ibrahim-tech/)
+
+## So funktioniert das Modell
+
+```mermaid
+stateDiagram-v2
+  [*] --> Rot
+  Rot --> RotGelb: 10 s
+  RotGelb --> Gruen: 2 s
+  Gruen --> Gelb: 8 s
+  Gelb --> Rot: 3 s
+```
+
+*Vereinfachtes Funktionsmodell, keine industrielle Schaltungs- oder Sicherheitsdokumentation.*
+
+## Selbst ausprobieren
+
+Die Anlage starten, einen vollständigen Zyklus verfolgen und die Dauer jeder Phase mit der Tabelle vergleichen. Pause und Reset testen.
+
+**Fragen zum Weiterlernen:** Warum ist ein Zustandsautomat übersichtlicher als eine lose Folge von Zeitverzögerungen? Was fehlt für eine echte Verkehrssteuerung?
+
+---
+
+## Technische Dokumentation
 
 Eine interaktive Simulation einer automatisierten
 Ampelsteuerung mit Python und Streamlit.
