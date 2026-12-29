@@ -8,6 +8,14 @@ Eine interaktive Lernsimulation für zeitgesteuerte Ablaufsteuerung mit einem en
 
 [**Interaktive Demo öffnen**](https://mahmud-smart-traffic.streamlit.app/) · [Tests & GitHub Actions](https://github.com/mahmud-ibrahim-tech/smart-traffic-light-control/actions) · [MI LAB Portfolio](https://mahmud-ibrahim-tech.github.io/mahmud-ibrahim-tech/)
 
+## Einblick in die Live-Demo
+
+![Screenshot der tatsächlichen Lernsimulation](docs/preview.webp)
+
+*Aufnahme der laufenden Lernanwendung im Dezember 2026, vor Aktualisierung des Logos. Alle Werte sind simuliert.*
+
+[![Automatisierte Tests](https://github.com/mahmud-ibrahim-tech/smart-traffic-light-control/actions/workflows/portfolio-tests.yml/badge.svg)](https://github.com/mahmud-ibrahim-tech/smart-traffic-light-control/actions/workflows/portfolio-tests.yml)
+
 ## So funktioniert das Modell
 
 ```mermaid
